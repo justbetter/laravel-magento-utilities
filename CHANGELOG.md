@@ -1,6 +1,14 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/justbetter/laravel-magento-utilities/compare/1.2.1...main)
+[Unreleased changes](https://github.com/justbetter/laravel-magento-utilities/compare/1.3.0...main)
+## [1.3.0](https://github.com/justbetter/laravel-magento-utilities/releases/tag/1.3.0) - 2026-12-17
+
+### What's Changed
+* Support product attributes by @VincentBean in https://github.com/justbetter/laravel-magento-utilities/pull/5
+
+
+**Full Changelog**: https://github.com/justbetter/laravel-magento-utilities/compare/1.2.1...1.3.0
+
 ## [1.2.1](https://github.com/justbetter/laravel-magento-utilities/releases/tag/1.2.1) - 2026-07-28
 
 **Full Changelog**: https://github.com/justbetter/laravel-magento-utilities/compare/1.2.0...1.2.1

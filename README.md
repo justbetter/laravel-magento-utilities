@@ -16,6 +16,7 @@ Currently, this packge provides the following utilities:
 - Fetching all stores.
 - Fetching all store configs.
 - Fetching all websites.
+- Fetching all product attributes, optionally for a store view.
 
 ## Example
 
@@ -27,6 +28,19 @@ use JustBetter\MagentoUtilities\Contracts\GetsWebsites;
 $contract = app(GetsWebsites::class);
 
 $websites = $contract->get();
+```
+
+An example to fetch the product attributes with the option labels of a store view.
+
+```php
+use JustBetter\MagentoUtilities\Contracts\GetsAttributes;
+
+$contract = app(GetsAttributes::class);
+
+$attribute = $contract->get('default')->firstWhere('attribute_code', 'color');
+
+$attribute->label();        // Color
+$attribute->optionLabels(); // ['12' => 'Red', '13' => 'Blue']
 ```
 
 ## Installation

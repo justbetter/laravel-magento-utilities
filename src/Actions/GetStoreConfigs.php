@@ -13,7 +13,7 @@ use JustBetter\MagentoUtilities\Data\StoreConfig;
 class GetStoreConfigs implements GetsStoreConfigs
 {
     /**
-     * @param  CachesResult<StoreConfigCollection>  $cache
+     * @param  CachesResult<array>  $cache
      */
     public function __construct(
         protected Magento $magento,

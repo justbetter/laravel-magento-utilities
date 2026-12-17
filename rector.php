@@ -2,7 +2,6 @@
 
 declare(strict_types=1);
 
-use Rector\CodingStyle\Rector\PostInc\PostIncDecToPreIncDecRector;
 use Rector\Config\RectorConfig;
 use Rector\Php74\Rector\Closure\ClosureToArrowFunctionRector;
 
@@ -13,7 +12,6 @@ return RectorConfig::configure()
     ])
     ->withPhpSets()
     ->withSkip([
-        PostIncDecToPreIncDecRector::class,
         ClosureToArrowFunctionRector::class,
     ])
     ->withPreparedSets(
